@@ -1,0 +1,22 @@
+﻿@model ProductCategoryListViewModel
+<section>
+    <h1>Products</h1>
+    @if(Model.Products is not null)
+    {
+        @foreach(var p in Model.Products)
+        {
+            <h2>Name : @p.Name</h2>
+            <h2>Price : $@p.Price</h2>
+        }
+    }
+    <hr/>
+    <h1>Categories</h1>
+    @if (Model.Categories is not null)
+    {
+        @foreach (var c in Model.Categories)
+        {
+            <h2>Title : @c.Title</h2>
+        }
+    }
+    <hr/>
+</section>

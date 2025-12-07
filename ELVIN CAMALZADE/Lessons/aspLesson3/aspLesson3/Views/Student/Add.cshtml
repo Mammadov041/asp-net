@@ -1,0 +1,8 @@
+﻿@model StudentAddViewModel
+
+<form asp-controller="Student" asp-action="Add">
+    <input placeholder="Id" asp-for="@Model.NewStudent.Id" style="display:none" />
+    <input placeholder="Firstname" asp-for="@Model.NewStudent.Firstname" />
+    <input placeholder="Lastname" asp-for="@Model.NewStudent.Lastname" />
+    <input placeholder="Email" asp-for="@Model.NewStudent.Email" />
+</form>

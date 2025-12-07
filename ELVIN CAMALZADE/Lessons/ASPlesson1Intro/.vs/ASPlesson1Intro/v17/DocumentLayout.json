@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Asus\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\IT STEP\\My Drive\\ASP.NET\\ELVIN CAMALZADE\\Lessons\\ASPlesson1Intro\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{310D62E7-5089-46F2-B220-E90E041A5360}|ASPlesson1Intro\\ASPlesson1Intro.csproj|c:\\users\\asus\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\it step\\my drive\\asp.net\\elvin camalzade\\lessons\\asplesson1intro\\asplesson1intro\\views\\home\\notfound.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{310D62E7-5089-46F2-B220-E90E041A5360}|ASPlesson1Intro\\ASPlesson1Intro.csproj|solutionrelative:asplesson1intro\\views\\home\\notfound.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{310D62E7-5089-46F2-B220-E90E041A5360}|ASPlesson1Intro\\ASPlesson1Intro.csproj|c:\\users\\asus\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\it step\\my drive\\asp.net\\elvin camalzade\\lessons\\asplesson1intro\\asplesson1intro\\views\\home\\employees.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{310D62E7-5089-46F2-B220-E90E041A5360}|ASPlesson1Intro\\ASPlesson1Intro.csproj|solutionrelative:asplesson1intro\\views\\home\\employees.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{310D62E7-5089-46F2-B220-E90E041A5360}|ASPlesson1Intro\\ASPlesson1Intro.csproj|c:\\users\\asus\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\it step\\my drive\\asp.net\\elvin camalzade\\lessons\\asplesson1intro\\asplesson1intro\\models\\employeedetailviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{310D62E7-5089-46F2-B220-E90E041A5360}|ASPlesson1Intro\\ASPlesson1Intro.csproj|solutionrelative:asplesson1intro\\models\\employeedetailviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{310D62E7-5089-46F2-B220-E90E041A5360}|ASPlesson1Intro\\ASPlesson1Intro.csproj|c:\\users\\asus\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\it step\\my drive\\asp.net\\elvin camalzade\\lessons\\asplesson1intro\\asplesson1intro\\entities\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{310D62E7-5089-46F2-B220-E90E041A5360}|ASPlesson1Intro\\ASPlesson1Intro.csproj|solutionrelative:asplesson1intro\\entities\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{310D62E7-5089-46F2-B220-E90E041A5360}|ASPlesson1Intro\\ASPlesson1Intro.csproj|c:\\users\\asus\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\it step\\my drive\\asp.net\\elvin camalzade\\lessons\\asplesson1intro\\asplesson1intro\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{310D62E7-5089-46F2-B220-E90E041A5360}|ASPlesson1Intro\\ASPlesson1Intro.csproj|solutionrelative:asplesson1intro\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\IT STEP\\My Drive\\ASP.NET\\ELVIN CAMALZADE\\Lessons\\ASPlesson1Intro\\ASPlesson1Intro\\Entities\\Employee.cs",
+              "RelativeDocumentMoniker": "ASPlesson1Intro\\Entities\\Employee.cs",
+              "ToolTip": "C:\\Users\\Asus\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\IT STEP\\My Drive\\ASP.NET\\ELVIN CAMALZADE\\Lessons\\ASPlesson1Intro\\ASPlesson1Intro\\Entities\\Employee.cs",
+              "RelativeToolTip": "ASPlesson1Intro\\Entities\\Employee.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAdAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-26T04:59:27.344Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EmployeeDetailViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\IT STEP\\My Drive\\ASP.NET\\ELVIN CAMALZADE\\Lessons\\ASPlesson1Intro\\ASPlesson1Intro\\Models\\EmployeeDetailViewModel.cs",
+              "RelativeDocumentMoniker": "ASPlesson1Intro\\Models\\EmployeeDetailViewModel.cs",
+              "ToolTip": "C:\\Users\\Asus\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\IT STEP\\My Drive\\ASP.NET\\ELVIN CAMALZADE\\Lessons\\ASPlesson1Intro\\ASPlesson1Intro\\Models\\EmployeeDetailViewModel.cs",
+              "RelativeToolTip": "ASPlesson1Intro\\Models\\EmployeeDetailViewModel.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAAtAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-25T07:53:54.764Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Employees.cshtml",
+              "DocumentMoniker": "C:\\Users\\Asus\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\IT STEP\\My Drive\\ASP.NET\\ELVIN CAMALZADE\\Lessons\\ASPlesson1Intro\\ASPlesson1Intro\\Views\\Home\\Employees.cshtml",
+              "RelativeDocumentMoniker": "ASPlesson1Intro\\Views\\Home\\Employees.cshtml",
+              "ToolTip": "C:\\Users\\Asus\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\IT STEP\\My Drive\\ASP.NET\\ELVIN CAMALZADE\\Lessons\\ASPlesson1Intro\\ASPlesson1Intro\\Views\\Home\\Employees.cshtml",
+              "RelativeToolTip": "ASPlesson1Intro\\Views\\Home\\Employees.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAAAlAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-25T07:11:08.295Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "NotFound.cshtml",
+              "DocumentMoniker": "C:\\Users\\Asus\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\IT STEP\\My Drive\\ASP.NET\\ELVIN CAMALZADE\\Lessons\\ASPlesson1Intro\\ASPlesson1Intro\\Views\\Home\\NotFound.cshtml",
+              "RelativeDocumentMoniker": "ASPlesson1Intro\\Views\\Home\\NotFound.cshtml",
+              "ToolTip": "C:\\Users\\Asus\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\IT STEP\\My Drive\\ASP.NET\\ELVIN CAMALZADE\\Lessons\\ASPlesson1Intro\\ASPlesson1Intro\\Views\\Home\\NotFound.cshtml",
+              "RelativeToolTip": "ASPlesson1Intro\\Views\\Home\\NotFound.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAMAAAAQAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-25T08:01:46.919Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\IT STEP\\My Drive\\ASP.NET\\ELVIN CAMALZADE\\Lessons\\ASPlesson1Intro\\ASPlesson1Intro\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "ASPlesson1Intro\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Asus\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\IT STEP\\My Drive\\ASP.NET\\ELVIN CAMALZADE\\Lessons\\ASPlesson1Intro\\ASPlesson1Intro\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "ASPlesson1Intro\\Controllers\\HomeController.cs",
+              "ViewState": "AQIAAHIAAAAAAAAAAAAcwJcAAAArAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-25T07:30:37.255Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

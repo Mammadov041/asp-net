@@ -1,0 +1,16 @@
+﻿@* @model WebApplication1.Models.EmployeeListViewModel *@
+@model EmployeeListViewModel
+@* <section class="container bg-primary">
+    @foreach (var e in Model.Employees)
+    {
+        <div style="width:40%;margin:auto">
+            <h2>Name : @e.Firstname</h2>
+            <h2>Surname : @e.Lastname</h2>
+            <h2>Score : @e.Point pts</h2>
+            <a asp-controller="Employee" asp-action="Delete" asp-route-id="@e.Id">Delete Employee</a>
+        </div>
+    }
+</section> *@
+<h1>From custom tag helper</h1>
+<employee-list count="2" sort="a-z"></employee-list>
+<a asp-controller="Employee" asp-action="Add">Add New Employee</a>

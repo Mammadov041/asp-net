@@ -1,0 +1,11 @@
+C:\Users\Asus\OneDrive\Рабочий стол\IT STEP\My Drive\ASP.NET\ELVIN CAMALZADE\Lessons\MicroServicesProject\Contact.Api.Models\bin\Debug\net8.0\Contact.Api.Models.deps.json
+C:\Users\Asus\OneDrive\Рабочий стол\IT STEP\My Drive\ASP.NET\ELVIN CAMALZADE\Lessons\MicroServicesProject\Contact.Api.Models\bin\Debug\net8.0\Contact.Api.Models.dll
+C:\Users\Asus\OneDrive\Рабочий стол\IT STEP\My Drive\ASP.NET\ELVIN CAMALZADE\Lessons\MicroServicesProject\Contact.Api.Models\bin\Debug\net8.0\Contact.Api.Models.pdb
+C:\Users\Asus\OneDrive\Рабочий стол\IT STEP\My Drive\ASP.NET\ELVIN CAMALZADE\Lessons\MicroServicesProject\Contact.Api.Models\obj\Debug\net8.0\Contact.Api.Models.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Asus\OneDrive\Рабочий стол\IT STEP\My Drive\ASP.NET\ELVIN CAMALZADE\Lessons\MicroServicesProject\Contact.Api.Models\obj\Debug\net8.0\Contact.Api.Models.AssemblyInfoInputs.cache
+C:\Users\Asus\OneDrive\Рабочий стол\IT STEP\My Drive\ASP.NET\ELVIN CAMALZADE\Lessons\MicroServicesProject\Contact.Api.Models\obj\Debug\net8.0\Contact.Api.Models.AssemblyInfo.cs
+C:\Users\Asus\OneDrive\Рабочий стол\IT STEP\My Drive\ASP.NET\ELVIN CAMALZADE\Lessons\MicroServicesProject\Contact.Api.Models\obj\Debug\net8.0\Contact.Api.Models.csproj.CoreCompileInputs.cache
+C:\Users\Asus\OneDrive\Рабочий стол\IT STEP\My Drive\ASP.NET\ELVIN CAMALZADE\Lessons\MicroServicesProject\Contact.Api.Models\obj\Debug\net8.0\Contact.Api.Models.dll
+C:\Users\Asus\OneDrive\Рабочий стол\IT STEP\My Drive\ASP.NET\ELVIN CAMALZADE\Lessons\MicroServicesProject\Contact.Api.Models\obj\Debug\net8.0\refint\Contact.Api.Models.dll
+C:\Users\Asus\OneDrive\Рабочий стол\IT STEP\My Drive\ASP.NET\ELVIN CAMALZADE\Lessons\MicroServicesProject\Contact.Api.Models\obj\Debug\net8.0\Contact.Api.Models.pdb
+C:\Users\Asus\OneDrive\Рабочий стол\IT STEP\My Drive\ASP.NET\ELVIN CAMALZADE\Lessons\MicroServicesProject\Contact.Api.Models\obj\Debug\net8.0\ref\Contact.Api.Models.dll

@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.10.35027.167
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AzureTestingWebApp", "AzureTestingWebApp\AzureTestingWebApp.csproj", "{FDEF5621-E08E-4948-A09F-15913DE638D6}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FDEF5621-E08E-4948-A09F-15913DE638D6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FDEF5621-E08E-4948-A09F-15913DE638D6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FDEF5621-E08E-4948-A09F-15913DE638D6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FDEF5621-E08E-4948-A09F-15913DE638D6}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7EA289DE-9B4C-4D57-B125-0A61CB700091}
+	EndGlobalSection
+EndGlobal

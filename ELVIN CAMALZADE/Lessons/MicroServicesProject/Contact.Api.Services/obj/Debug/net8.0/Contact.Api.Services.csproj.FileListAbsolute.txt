@@ -1,0 +1,15 @@
+C:\Users\Asus\OneDrive\Рабочий стол\IT STEP\My Drive\ASP.NET\ELVIN CAMALZADE\Lessons\MicroServicesProject\Contact.Api.Services\bin\Debug\net8.0\Contact.Api.Services.deps.json
+C:\Users\Asus\OneDrive\Рабочий стол\IT STEP\My Drive\ASP.NET\ELVIN CAMALZADE\Lessons\MicroServicesProject\Contact.Api.Services\bin\Debug\net8.0\Contact.Api.Services.dll
+C:\Users\Asus\OneDrive\Рабочий стол\IT STEP\My Drive\ASP.NET\ELVIN CAMALZADE\Lessons\MicroServicesProject\Contact.Api.Services\bin\Debug\net8.0\Contact.Api.Services.pdb
+C:\Users\Asus\OneDrive\Рабочий стол\IT STEP\My Drive\ASP.NET\ELVIN CAMALZADE\Lessons\MicroServicesProject\Contact.Api.Services\bin\Debug\net8.0\Contact.Api.Models.dll
+C:\Users\Asus\OneDrive\Рабочий стол\IT STEP\My Drive\ASP.NET\ELVIN CAMALZADE\Lessons\MicroServicesProject\Contact.Api.Services\bin\Debug\net8.0\Contact.Api.Models.pdb
+C:\Users\Asus\OneDrive\Рабочий стол\IT STEP\My Drive\ASP.NET\ELVIN CAMALZADE\Lessons\MicroServicesProject\Contact.Api.Services\obj\Debug\net8.0\Contact.Api.Services.csproj.AssemblyReference.cache
+C:\Users\Asus\OneDrive\Рабочий стол\IT STEP\My Drive\ASP.NET\ELVIN CAMALZADE\Lessons\MicroServicesProject\Contact.Api.Services\obj\Debug\net8.0\Contact.Api.Services.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Asus\OneDrive\Рабочий стол\IT STEP\My Drive\ASP.NET\ELVIN CAMALZADE\Lessons\MicroServicesProject\Contact.Api.Services\obj\Debug\net8.0\Contact.Api.Services.AssemblyInfoInputs.cache
+C:\Users\Asus\OneDrive\Рабочий стол\IT STEP\My Drive\ASP.NET\ELVIN CAMALZADE\Lessons\MicroServicesProject\Contact.Api.Services\obj\Debug\net8.0\Contact.Api.Services.AssemblyInfo.cs
+C:\Users\Asus\OneDrive\Рабочий стол\IT STEP\My Drive\ASP.NET\ELVIN CAMALZADE\Lessons\MicroServicesProject\Contact.Api.Services\obj\Debug\net8.0\Contact.Api.Services.csproj.CoreCompileInputs.cache
+C:\Users\Asus\OneDrive\Рабочий стол\IT STEP\My Drive\ASP.NET\ELVIN CAMALZADE\Lessons\MicroServicesProject\Contact.Api.Services\obj\Debug\net8.0\Contact..82A1E8D4.Up2Date
+C:\Users\Asus\OneDrive\Рабочий стол\IT STEP\My Drive\ASP.NET\ELVIN CAMALZADE\Lessons\MicroServicesProject\Contact.Api.Services\obj\Debug\net8.0\Contact.Api.Services.dll
+C:\Users\Asus\OneDrive\Рабочий стол\IT STEP\My Drive\ASP.NET\ELVIN CAMALZADE\Lessons\MicroServicesProject\Contact.Api.Services\obj\Debug\net8.0\refint\Contact.Api.Services.dll
+C:\Users\Asus\OneDrive\Рабочий стол\IT STEP\My Drive\ASP.NET\ELVIN CAMALZADE\Lessons\MicroServicesProject\Contact.Api.Services\obj\Debug\net8.0\Contact.Api.Services.pdb
+C:\Users\Asus\OneDrive\Рабочий стол\IT STEP\My Drive\ASP.NET\ELVIN CAMALZADE\Lessons\MicroServicesProject\Contact.Api.Services\obj\Debug\net8.0\ref\Contact.Api.Services.dll

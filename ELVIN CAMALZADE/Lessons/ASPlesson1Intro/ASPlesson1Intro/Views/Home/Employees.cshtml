@@ -1,0 +1,27 @@
+﻿@model ASPlesson1Intro.Models.EmployeeListViewModel
+
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta name="viewport" content="width=device-width" />
+        <title>EmployeeDetail</title>
+    </head>
+    <body>
+        <h1>I have @Model.Employees.Count() Employees : </h1>
+    @foreach (var e in Model.Employees)
+    {
+        <h1>ID - @e.Id</h1>
+        <h1>Firstname :  @e.Firstname</h1>
+        <h1>Lastname  : @e.Lastname</h1>
+        <hr/>
+    }
+    @if( Model.Cities != null ){
+
+    <h1>I HAVE @Model.Cities.Count() Cities : </h1>
+    @foreach(var c in Model.Cities)
+    {
+        <h1 style="color:aquamarine">@c</h1>
+    }
+    }
+</body>
+</html>

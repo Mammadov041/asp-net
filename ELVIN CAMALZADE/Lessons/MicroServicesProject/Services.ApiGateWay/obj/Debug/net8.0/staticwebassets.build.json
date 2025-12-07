@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "aRKKeUE7aSaVZzFj1M8za3egGkOQzH/02QQL42Kb+m0=",
+  "Source": "Services.ApiGateWay",
+  "BasePath": "_content/Services.ApiGateWay",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

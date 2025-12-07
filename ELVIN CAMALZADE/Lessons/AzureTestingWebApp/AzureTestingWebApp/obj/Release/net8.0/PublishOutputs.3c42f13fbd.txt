@@ -1,0 +1,7 @@
+C:\Users\Asus\OneDrive\Рабочий стол\IT STEP\My Drive\ASP.NET\ELVIN CAMALZADE\Lessons\AzureTestingWebApp\AzureTestingWebApp\obj\Release\net8.0\PubTmp\Out\AzureTestingWebApp.exe
+C:\Users\Asus\OneDrive\Рабочий стол\IT STEP\My Drive\ASP.NET\ELVIN CAMALZADE\Lessons\AzureTestingWebApp\AzureTestingWebApp\obj\Release\net8.0\PubTmp\Out\appsettings.Development.json
+C:\Users\Asus\OneDrive\Рабочий стол\IT STEP\My Drive\ASP.NET\ELVIN CAMALZADE\Lessons\AzureTestingWebApp\AzureTestingWebApp\obj\Release\net8.0\PubTmp\Out\appsettings.json
+C:\Users\Asus\OneDrive\Рабочий стол\IT STEP\My Drive\ASP.NET\ELVIN CAMALZADE\Lessons\AzureTestingWebApp\AzureTestingWebApp\obj\Release\net8.0\PubTmp\Out\AzureTestingWebApp.dll
+C:\Users\Asus\OneDrive\Рабочий стол\IT STEP\My Drive\ASP.NET\ELVIN CAMALZADE\Lessons\AzureTestingWebApp\AzureTestingWebApp\obj\Release\net8.0\PubTmp\Out\AzureTestingWebApp.deps.json
+C:\Users\Asus\OneDrive\Рабочий стол\IT STEP\My Drive\ASP.NET\ELVIN CAMALZADE\Lessons\AzureTestingWebApp\AzureTestingWebApp\obj\Release\net8.0\PubTmp\Out\AzureTestingWebApp.runtimeconfig.json
+C:\Users\Asus\OneDrive\Рабочий стол\IT STEP\My Drive\ASP.NET\ELVIN CAMALZADE\Lessons\AzureTestingWebApp\AzureTestingWebApp\obj\Release\net8.0\PubTmp\Out\AzureTestingWebApp.pdb

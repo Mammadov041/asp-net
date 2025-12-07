@@ -1,0 +1,21 @@
+﻿@model EmployeeAddViewModel
+<section>
+    <form asp-controller="Employee" asp-action="Add">
+        <div>
+            <label asp-for="@Model.Employee.Firstname"></label>
+            <input asp-for="@Model.Employee.Firstname" />
+            <span style="color:red" asp-validation-for="@Model.Employee.Firstname"></span>
+        </div>
+        <div>
+            <label asp-for="@Model.Employee.Lastname"></label>
+            <input asp-for="@Model.Employee.Lastname" />
+            <span style="color:red" asp-validation-for="@Model.Employee.Lastname"></span>
+        </div>
+        <div>
+            <label asp-for="@Model.Employee.Point"></label>
+            <input asp-for="@Model.Employee.Point"/>
+            <span style="color:red" asp-validation-for="@Model.Employee.Point"></span>
+        </div>
+        <button type="submit">Add new Employee</button>
+    </form>
+</section>

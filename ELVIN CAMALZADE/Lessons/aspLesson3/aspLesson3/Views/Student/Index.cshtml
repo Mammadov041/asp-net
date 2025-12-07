@@ -1,0 +1,9 @@
+﻿@model StudentIndexViewModel
+
+<h1>All Students : </h1>
+@foreach (var student in Model.Students){
+    <p>Firstname : @student.Firstname</p>
+    <p>Lastname : @student.Lastname</p>
+    <p>Email : @student.Email</p>
+    <hr/>
+}

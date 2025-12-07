@@ -1,0 +1,6 @@
+@ASPLesson25JWT_HostAddress = http://localhost:5150
+
+GET {{ASPLesson25JWT_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
